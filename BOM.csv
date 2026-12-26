@@ -1,0 +1,10 @@
+Part,Quantity,Cost_INR_total,Basis
+HLK-LD2451 radar,1,1332,Online listing
+HLK-LD2410C presence sensor,2,990,Online listing
+12.8V 12Ah LiFePO4 battery with BMS,1,3055,Online listing
+30W solar panel,1,1442,Online listing
+"ESP32, DS3231 clock, microSD",1,650,Team estimate
+"Amber LED modules, MOSFETs, button",1,1200,Team estimate
+"Solar charger, buck converter, fuse",1,700,Team estimate
+IP65 enclosure and pole clamps,1,1500,Team estimate
+TOTAL (excludes pole and labour),,10869,
